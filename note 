@@ -1,0 +1,23 @@
+Realizza un app per la gestione finanziaria di fatturazione di un poliambulatorio medico.
+
+L'app deve permettere di:
+- gestire anagrafica di pazienti, medici, prestazioni, assicurazioni e aziende convenzionate
+- registrare e tracciare tutte le prestazioni erogate
+- calcolare automaticamente il compenso dei medici secondo percentuali, affitto srtanza o modelli misti
+- gestire incassi (contanti, POS, bonifico, online)
+- tracciare pagamenti parziali, acconti e insoluti
+- emettere fatturee elettroniche e note di credito automaticamente
+- fatturare in modo continuativo assicurazioni e aziende convenzionate
+- monitorare crediti aperti e scadenze di pagamento
+- generare report mensili di compensi medici
+- genere report economici per la direzione
+- analizzare fatturato pe rmedico, specialità, stanza e periodo
+
+L'app deve essere in grado di gestire tutto ciò che a mano diventa difficile e rischioso. Questa app permette di gestire tutto ciò in modo automatico e in tempo reale. Senza errori che manualmente potrebbero essere commessi e inoltre porterebbe anche ad eventuali multe o segnalazioni.
+
+ Realizza un file di progetto .MD con le specifiche del progetto da dare al team di sviluppo. 
+ Lo Stack technologico deve essere :
+ - NextJS
+ - TailwindCSS
+ - Database in NEON DB
+ 
